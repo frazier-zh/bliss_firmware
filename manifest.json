@@ -1,9 +1,19 @@
 {
   "schema": 1,
-  "updated": "2026-11-06",
+  "updated": "2026-11-27",
   "hardware": {
     "3.3": {
       "releases": [
+        {
+          "version": "4.0.0",
+          "url": "https://github.com/frazier-zh/bliss_firmware/releases/download/fw-4.0.0/bliss-hw3.3-fw4.0.0.bin",
+          "sha256": "636ee89d07494708631098a79176e5cc3f65ea18ac68c60d585f6f30ac947adb",
+          "size": 271847,
+          "released": "2026-11-27",
+          "min_app": "0.3.0",
+          "min_from": "3.4.0",
+          "notes": "Routines without a phone, stored settings, a log the app asks for"
+        },
         {
           "version": "3.4.2",
           "url": "https://github.com/frazier-zh/bliss_firmware/releases/download/fw-3.4.2/bliss-hw3.3-fw3.4.2.bin",
@@ -28,6 +38,16 @@
     },
     "3.4": {
       "releases": [
+        {
+          "version": "4.0.0",
+          "url": "https://github.com/frazier-zh/bliss_firmware/releases/download/fw-4.0.0/bliss-hw3.4-fw4.0.0.bin",
+          "sha256": "833f62d494b929db0b388011052db9a5b9ec25c748a198e71b88d674eb5b1ce4",
+          "size": 275902,
+          "released": "2026-11-27",
+          "min_app": "0.3.0",
+          "min_from": "3.4.0",
+          "notes": "Routines without a phone, stored settings, a log the app asks for"
+        },
         {
           "version": "3.4.2",
           "url": "https://github.com/frazier-zh/bliss_firmware/releases/download/fw-3.4.2/bliss-hw3.4-fw3.4.2.bin",
