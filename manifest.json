@@ -1,9 +1,19 @@
 {
   "schema": 1,
-  "updated": "2026-11-27",
+  "updated": "2026-12-01",
   "hardware": {
     "3.3": {
       "releases": [
+        {
+          "version": "4.0.1",
+          "url": "https://github.com/frazier-zh/bliss_firmware/releases/download/fw-4.0.1/bliss-hw3.3-fw4.0.1.bin",
+          "sha256": "4fc881f4543450693adcaebe68ffbbf4e28442b775b2eecda48b92e1fec25d0d",
+          "size": 271779,
+          "released": "2026-12-01",
+          "min_app": "0.3.0",
+          "min_from": "3.4.0",
+          "notes": "A steady battery percent from a measured discharge; a cancelled pairing is not a bad key"
+        },
         {
           "version": "4.0.0",
           "url": "https://github.com/frazier-zh/bliss_firmware/releases/download/fw-4.0.0/bliss-hw3.3-fw4.0.0.bin",
@@ -38,6 +48,16 @@
     },
     "3.4": {
       "releases": [
+        {
+          "version": "4.0.1",
+          "url": "https://github.com/frazier-zh/bliss_firmware/releases/download/fw-4.0.1/bliss-hw3.4-fw4.0.1.bin",
+          "sha256": "ccb8b57db8fedbfe814522e2eee427af89c219afc516ef11682a7fdb96dc7138",
+          "size": 275847,
+          "released": "2026-12-01",
+          "min_app": "0.3.0",
+          "min_from": "3.4.0",
+          "notes": "A steady battery percent from a measured discharge; a cancelled pairing is not a bad key"
+        },
         {
           "version": "4.0.0",
           "url": "https://github.com/frazier-zh/bliss_firmware/releases/download/fw-4.0.0/bliss-hw3.4-fw4.0.0.bin",
