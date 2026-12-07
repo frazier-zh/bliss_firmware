@@ -1,9 +1,19 @@
 {
   "schema": 1,
-  "updated": "2026-12-01",
+  "updated": "2026-12-07",
   "hardware": {
     "3.3": {
       "releases": [
+        {
+          "version": "4.0.2",
+          "url": "https://github.com/frazier-zh/bliss_firmware/releases/download/fw-4.0.2/bliss-hw3.3-fw4.0.2.bin",
+          "sha256": "0159a50aa186a155ef342e1a984188dc790635c342b07ed0e796411d90d713f0",
+          "size": 273491,
+          "released": "2026-12-07",
+          "min_app": "0.3.0",
+          "min_from": "3.4.0",
+          "notes": "A phone that lost its key pairs again without the button; a flat battery holds the device at boot"
+        },
         {
           "version": "4.0.1",
           "url": "https://github.com/frazier-zh/bliss_firmware/releases/download/fw-4.0.1/bliss-hw3.3-fw4.0.1.bin",
@@ -48,6 +58,16 @@
     },
     "3.4": {
       "releases": [
+        {
+          "version": "4.0.2",
+          "url": "https://github.com/frazier-zh/bliss_firmware/releases/download/fw-4.0.2/bliss-hw3.4-fw4.0.2.bin",
+          "sha256": "1d6350713e79f593affc1a2c042bcbc31cb845a5f0fb1221a92907d7861ede36",
+          "size": 277558,
+          "released": "2026-12-07",
+          "min_app": "0.3.0",
+          "min_from": "3.4.0",
+          "notes": "A phone that lost its key pairs again without the button; a flat battery holds the device at boot"
+        },
         {
           "version": "4.0.1",
           "url": "https://github.com/frazier-zh/bliss_firmware/releases/download/fw-4.0.1/bliss-hw3.4-fw4.0.1.bin",
